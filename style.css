@@ -1,0 +1,166 @@
+/* body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Story bar */
+.story-bar {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+  background: #111;
+  width: 100%;
+}
+.story-bar img {
+  width: 50px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #fff;
+}
+
+/* Story Viewer */
+.story-viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.story-content img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tap-zone {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+}
+.left { left: 0; }
+.right { right: 0; }
+
+/* Progress bar */
+.progress-bar {
+  height: 5px;
+  width: 0%;
+  background: #fff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: width 5s linear;
+}
+
+/* Loader */
+.loader {
+  margin-top: 20px;
+  font-size: 18px;
+}
+.hidden {
+  display: none;
+} */
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5; /* light grey background */
+  color: #000; /* black text */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Story bar */
+.story-bar {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+  background: #fff; /* white background */
+  width: 100%;
+  border-bottom: 1px solid #ddd; /* subtle separation */
+}
+.story-bar img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #000; /* black border */
+}
+
+/* Story Viewer */
+.story-viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #eaeaea; /* light grey viewer background */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.story-content img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tap-zone {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+}
+.left { left: 0; }
+.right { right: 0; }
+
+/* Progress bar */
+.progress-bar {
+  height: 5px;
+  width: 0%;
+  background: #000; /* black instead of white */
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: width 5s linear;
+}
+
+/* Loader */
+.loader {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+}
+.hidden {
+  display: none;
+}
+
